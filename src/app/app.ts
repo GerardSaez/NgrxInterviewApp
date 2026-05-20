@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { CharactersListComponent } from './features/characters/characters-list.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
+  imports: [CharactersListComponent],
+  template: `<app-characters-list></app-characters-list>`,
   styleUrl: './app.scss'
 })
 export class App {
